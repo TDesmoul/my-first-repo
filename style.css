@@ -9,3 +9,8 @@ h1 {
   color: purple;
   font-family: "Courier Prime", monospace;
 }
+
+.container {
+  width: 80vw;
+  margin: auto;
+}
